@@ -1,0 +1,42 @@
+{
+  "surface": "admin",
+  "viewport": "ipad",
+  "items": [
+    {
+      "file": "01-home.jpg",
+      "title": "الإدارة — الرئيسية (شبكة الأقسام)",
+      "path": "/ar/admin",
+      "ok": true
+    },
+    {
+      "file": "02-section-hr.jpg",
+      "title": "قسم: الموارد البشرية",
+      "path": "/ar/admin/section/hr",
+      "ok": true
+    },
+    {
+      "file": "03-section-assets.jpg",
+      "title": "قسم: الأصول والمخزون",
+      "path": "/ar/admin/section/assets",
+      "ok": true
+    },
+    {
+      "file": "04-section-purchasing.jpg",
+      "title": "قسم: المشتريات",
+      "path": "/ar/admin/section/purchasing",
+      "ok": true
+    },
+    {
+      "file": "05-hr-employees.jpg",
+      "title": "الموظفون",
+      "path": "/ar/admin/hr/employees",
+      "ok": true
+    },
+    {
+      "file": "06-en-home.jpg",
+      "title": "English (LTR) — Admin home",
+      "path": "/en/admin",
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "surface": "customer",
+  "viewport": "android",
+  "items": [
+    {
+      "file": "01-home-new-visitor.jpg",
+      "title": "الرئيسية لزائر جديد (مع اقتراح التثبيت كتطبيق)",
+      "path": "/ar/my",
+      "ok": true
+    },
+    {
+      "file": "02-branches.jpg",
+      "title": "الفروع",
+      "path": "/ar/my/branches",
+      "ok": true
+    },
+    {
+      "file": "03-step1-choose-empty.jpg",
+      "title": "الشاشة 1 «وش ودك تركب؟» — قبل الاختيار",
+      "path": "/ar/my/b/WHYNOT",
+      "ok": true
+    },
+    {
+      "file": "04-step1-choose-selected.jpg",
+      "title": "الشاشة 1 — عدة أنواع مختارة",
+      "path": "/ar/my/b/WHYNOT",
+      "ok": true
+    },
+    {
+      "file": "05-step2-duration-price.jpg",
+      "title": "الشاشة 2 «كم مدة رحلتك؟» — المدة والسعر",
+      "path": "/ar/my/b/WHYNOT",
+      "ok": true
+    },
+    {
+      "file": "06-step2-code-invalid.jpg",
+      "title": "الشاشة 2 — كود خصم غير صالح",
+      "path": "/ar/my/b/WHYNOT",
+      "ok": true
+    },
+    {
+      "file": "07-step2-code-applied.jpg",
+      "title": "الشاشة 2 — كود WELCOME15 مطبّق",
+      "path": "/ar/my/b/WHYNOT",
+      "ok": true
+    },
+    {
+      "file": "08-step3-details-empty.jpg",
+      "title": "الشاشة 3 «جاهز تنطلق!» — بيانات عميل جديد",
+      "path": "/ar/my/b/WHYNOT",
+      "ok": true
+    },
+    {
+      "file": "09-step3-details-filled.jpg",
+      "title": "الشاشة 3 — البيانات مكتملة",
+      "path": "/ar/my/b/WHYNOT",
+      "ok": true
+    },
+    {
+      "file": "10-step3-returning-customer-mode.jpg",
+      "title": "الشاشة 3 — وضع العميل العائد",
+      "path": "/ar/my/b/WHYNOT",
+      "ok": true
+    },
+    {
+      "file": "11-review-and-sign.jpg",
+      "title": "مراجعة الطلب وتوقيع العقد",
+      "path": "/ar/my/o/6bc7a687-0d27-4ed2-8fbd-98c5cdac659f",
+      "ok": true
+    },
+    {
+      "file": "12-order-number-preparing.jpg",
+      "title": "رقم الطلب + «نجهّز مركباتك الآن» + الدفع عند الكاشير ومهلة الدفع",
+      "path": "/ar/my/o/6bc7a687-0d27-4ed2-8fbd-98c5cdac659f",
+      "ok": true
+    },
+    {
+      "file": "13-order-menu-unpaid.jpg",
+      "title": "قائمة الثلاث نقاط قبل الدفع: إلغاء الطلب، طلب مساعدة، تقديم شكوى",
+      "path": "/ar/my/o/6bc7a687-0d27-4ed2-8fbd-98c5cdac659f",
+      "ok": true
+    },
+    {
+      "file": "14-cancel-confirm-dialog.jpg",
+      "title": "تأكيد إلغاء الطلب قبل الدفع (السبب + تأكيد)",
+      "path": "/ar/my/o/6bc7a687-0d27-4ed2-8fbd-98c5cdac659f",
+      "ok": true
+    },
+    {
+      "file": "15-vehicles-ready-alert.jpg",
+      "title": "تنبيه «مركباتك جاهزة للاستلام»",
+      "path": "/ar/my/o/6bc7a687-0d27-4ed2-8fbd-98c5cdac659f",
+      "ok": true
+    },
+    {
+      "file": "16-order-menu-paid.jpg",
+      "title": "قائمة الثلاث نقاط بعد الدفع: طلب مساعدة، تقديم شكوى",
+      "path": "/ar/my/o/6bc7a687-0d27-4ed2-8fbd-98c5cdac659f",
+      "ok": true
+    },
+    {
+      "file": "17-help-dialog.jpg",
+      "title": "طلب مساعدة — يصل لموظف الفرع ويُسجّل وقت الطلب والاستجابة",
+      "path": "/ar/my/o/6bc7a687-0d27-4ed2-8fbd-98c5cdac659f",
+      "ok": true
+    },
+    {
+      "file": "18-complaint-dialog.jpg",
+      "title": "تقديم شكوى — ملاحظات وصورة، مرتبطة بالطلب والفرع تلقائيًا",
+      "path": "/ar/my/o/6bc7a687-0d27-4ed2-8fbd-98c5cdac659f",
+      "ok": true
+    },
+    {
+      "file": "19-rental-active-timer.jpg",
+      "title": "المؤقت بعد التسليم (مؤقت واحد عند تطابق أوقات الانتهاء) + زر الإرجاع الثابت",
+      "path": "/ar/my/o/6bc7a687-0d27-4ed2-8fbd-98c5cdac659f",
+      "ok": true
+    },
+    {
+      "file": "20-rental-order-details-open.jpg",
+      "title": "تفاصيل الطلب بعد فتحها",
+      "path": "/ar/my/o/6bc7a687-0d27-4ed2-8fbd-98c5cdac659f",
+      "ok": true
+    },
+    {
+      "file": "21-return-sheet.jpg",
+      "title": "إرجاع المركبات — الخطوات والاتجاهات وزر «أنا في الطريق»",
+      "path": "/ar/my/o/6bc7a687-0d27-4ed2-8fbd-98c5cdac659f",
+      "ok": true
+    },
+    {
+      "file": "22-rental-ended-alert.jpg",
+      "title": "تنبيه «انتهت مدة التأجير، يرجى إعادة المركبات»",
+      "path": "/ar/my/o/6bc7a687-0d27-4ed2-8fbd-98c5cdac659f",
+      "ok": true
+    },
+    {
+      "file": "23-order-closed.jpg",
+      "title": "الطلب مغلق بعد الإعادة",
+      "path": "/ar/my/o/6bc7a687-0d27-4ed2-8fbd-98c5cdac659f",
+      "ok": true
+    },
+    {
+      "file": "24-home-order-card-menu.jpg",
+      "title": "بطاقة الطلب في «طلباتي الحالية» مع قائمة الثلاث نقاط",
+      "path": "/ar/my",
+      "ok": true
+    },
+    {
+      "file": "25-order-cancelled.jpg",
+      "title": "طلب ألغاه العميل (السبب والوقت)",
+      "path": "/ar/my/o/879a075d-ef63-4f69-961b-518b5238f663",
+      "ok": true
+    },
+    {
+      "file": "26-home-returning-customer.jpg",
+      "title": "الرئيسية لعميل عائد",
+      "path": "/ar/my",
+      "ok": true
+    },
+    {
+      "file": "27-account.jpg",
+      "title": "حسابي",
+      "path": "/ar/my/account",
+      "ok": true
+    },
+    {
+      "file": "28-documents.jpg",
+      "title": "الفواتير والعقود",
+      "path": "/ar/my/documents",
+      "ok": true
+    },
+    {
+      "file": "29-document-detail.jpg",
+      "title": "تفاصيل مستند",
+      "path": "/ar/my/documents/2de22cd2-edf9-4fc6-8a6e-01b46123c961",
+      "ok": true
+    },
+    {
+      "file": "30-en-step1-choose.jpg",
+      "title": "English (LTR) — Screen 1",
+      "path": "/en/my/b/WHYNOT",
+      "ok": true
+    },
+    {
+      "file": "31-en-account.jpg",
+      "title": "English (LTR) — Account",
+      "path": "/en/my/account",
+      "ok": true
+    }
+  ]
+}

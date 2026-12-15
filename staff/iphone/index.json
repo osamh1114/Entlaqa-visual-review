@@ -1,0 +1,276 @@
+{
+  "surface": "staff",
+  "viewport": "iphone",
+  "items": [
+    {
+      "file": "01-login.jpg",
+      "title": "تسجيل دخول الموظفين",
+      "path": "/ar/login",
+      "ok": true
+    },
+    {
+      "file": "02-pos-home.jpg",
+      "title": "نقطة البيع — الرئيسية (الكاشير)",
+      "path": "/ar/pos",
+      "ok": true
+    },
+    {
+      "file": "03-pos-shift.jpg",
+      "title": "الوردية",
+      "path": "/ar/pos/shift",
+      "ok": true
+    },
+    {
+      "file": "04-pos-new-order.jpg",
+      "title": "طلب جديد من الكاونتر",
+      "path": "/ar/pos/new",
+      "ok": true
+    },
+    {
+      "file": "05-pos-rentals.jpg",
+      "title": "قائمة الطلبات والتأجيرات",
+      "path": "/ar/pos/rentals",
+      "ok": true
+    },
+    {
+      "file": "06-board.jpg",
+      "title": "لوحة الطلبات (شاشة المطبخ)",
+      "path": "/ar/board",
+      "ok": true
+    },
+    {
+      "file": "07-order-awaiting-signature.jpg",
+      "title": "الطلب بانتظار توقيع العميل",
+      "path": "/ar/pos/rentals/a0a12b9f-7596-45a0-8597-7910292714b7",
+      "ok": true
+    },
+    {
+      "file": "08-order-signed-verify-id.jpg",
+      "title": "الطلب موقّع — التحقق من الهوية",
+      "path": "/ar/pos/rentals/a0a12b9f-7596-45a0-8597-7910292714b7",
+      "ok": true
+    },
+    {
+      "file": "09-order-vehicles-ready.jpg",
+      "title": "تأكيد «المركبات جاهزة» (يصل تنبيه للعميل)",
+      "path": "/ar/pos/rentals/a0a12b9f-7596-45a0-8597-7910292714b7",
+      "ok": true
+    },
+    {
+      "file": "10-board-with-order.jpg",
+      "title": "لوحة الطلبات مع طلب جديد",
+      "path": "/ar/board",
+      "ok": true
+    },
+    {
+      "file": "11-order-payment.jpg",
+      "title": "تسجيل الدفع",
+      "path": "/ar/pos/rentals/a0a12b9f-7596-45a0-8597-7910292714b7",
+      "ok": true
+    },
+    {
+      "file": "12-order-assign-vehicle.jpg",
+      "title": "مسح/إدخال رمز المركبة",
+      "path": "/ar/pos/rentals/a0a12b9f-7596-45a0-8597-7910292714b7",
+      "ok": true
+    },
+    {
+      "file": "13-order-ready-to-hand-over.jpg",
+      "title": "جاهز للتسليم",
+      "path": "/ar/pos/rentals/a0a12b9f-7596-45a0-8597-7910292714b7",
+      "ok": true
+    },
+    {
+      "file": "14-order-active.jpg",
+      "title": "التأجير جارٍ (مع المؤقت)",
+      "path": "/ar/pos/rentals/a0a12b9f-7596-45a0-8597-7910292714b7",
+      "ok": true
+    },
+    {
+      "file": "15-order-swap-vehicle.jpg",
+      "title": "استبدال مركبة أثناء التأجير",
+      "path": "/ar/pos/rentals/a0a12b9f-7596-45a0-8597-7910292714b7",
+      "ok": true
+    },
+    {
+      "file": "16-board-active.jpg",
+      "title": "لوحة الطلبات — مركبات مع العملاء",
+      "path": "/ar/board",
+      "ok": true
+    },
+    {
+      "file": "17-order-closed.jpg",
+      "title": "الطلب مغلق بعد الإعادة",
+      "path": "/ar/pos/rentals/a0a12b9f-7596-45a0-8597-7910292714b7",
+      "ok": true
+    },
+    {
+      "file": "18-order-pay-deadline.jpg",
+      "title": "مهلة الدفع قبل الإلغاء التلقائي",
+      "path": "/ar/pos/rentals/8e3f5a8e-72b2-4c18-a362-7c211efaa23f",
+      "ok": true
+    },
+    {
+      "file": "19-order-help-request.jpg",
+      "title": "طلب مساعدة من العميل — وقت الطلب وزر الاستجابة",
+      "path": "/ar/pos/rentals/8e3f5a8e-72b2-4c18-a362-7c211efaa23f",
+      "ok": true
+    },
+    {
+      "file": "20-invoice.jpg",
+      "title": "الفاتورة",
+      "path": "/ar/pos/invoices/1050917c-7056-4e8a-a4f4-6500dc437294",
+      "ok": true
+    },
+    {
+      "file": "21-staff-account.jpg",
+      "title": "حساب الموظف",
+      "path": "/ar/account",
+      "ok": true
+    },
+    {
+      "file": "22-notifications.jpg",
+      "title": "الإشعارات",
+      "path": "/ar/notifications",
+      "ok": true
+    },
+    {
+      "file": "23-manager-home.jpg",
+      "title": "مدير الفرع — الرئيسية",
+      "path": "/ar/staff",
+      "ok": true
+    },
+    {
+      "file": "24-manager-team.jpg",
+      "title": "الفريق",
+      "path": "/ar/staff/team",
+      "ok": true
+    },
+    {
+      "file": "25-manager-bikes.jpg",
+      "title": "مركبات الفرع",
+      "path": "/ar/staff/bikes",
+      "ok": true
+    },
+    {
+      "file": "26-manager-followups.jpg",
+      "title": "المتابعات",
+      "path": "/ar/staff/followups",
+      "ok": true
+    },
+    {
+      "file": "27-manager-hr.jpg",
+      "title": "الموارد البشرية للفرع",
+      "path": "/ar/staff/hr",
+      "ok": true
+    },
+    {
+      "file": "28-manager-attendance.jpg",
+      "title": "الحضور",
+      "path": "/ar/staff/hr/attendance",
+      "ok": true
+    },
+    {
+      "file": "29-manager-roster.jpg",
+      "title": "جدول المناوبات",
+      "path": "/ar/staff/hr/roster",
+      "ok": true
+    },
+    {
+      "file": "30-manager-leave.jpg",
+      "title": "الإجازات",
+      "path": "/ar/staff/hr/leave",
+      "ok": true
+    },
+    {
+      "file": "31-manager-tasks.jpg",
+      "title": "المهام",
+      "path": "/ar/staff/hr/tasks",
+      "ok": true
+    },
+    {
+      "file": "32-manager-targets.jpg",
+      "title": "الأهداف",
+      "path": "/ar/forbidden",
+      "ok": true
+    },
+    {
+      "file": "33-manager-kpi.jpg",
+      "title": "مؤشرات الأداء",
+      "path": "/ar/staff/hr/kpi",
+      "ok": true
+    },
+    {
+      "file": "34-manager-complaint-photo.jpg",
+      "title": "شكوى العميل مع الصورة + سجل طلبات المساعدة (وقت الطلب والاستجابة)",
+      "path": "/ar/staff/followups",
+      "ok": true
+    },
+    {
+      "file": "35-employee-home.jpg",
+      "title": "بوابة الموظف — اليوم والحضور",
+      "path": "/ar/employee",
+      "ok": true
+    },
+    {
+      "file": "36-employee-schedule.jpg",
+      "title": "جدولي",
+      "path": "/ar/employee/schedule",
+      "ok": true
+    },
+    {
+      "file": "37-employee-tasks.jpg",
+      "title": "مهامي",
+      "path": "/ar/employee/tasks",
+      "ok": true
+    },
+    {
+      "file": "38-employee-requests.jpg",
+      "title": "طلباتي",
+      "path": "/ar/employee/requests",
+      "ok": true
+    },
+    {
+      "file": "39-employee-pay.jpg",
+      "title": "راتبي",
+      "path": "/ar/employee/pay",
+      "ok": true
+    },
+    {
+      "file": "40-employee-performance.jpg",
+      "title": "أدائي",
+      "path": "/ar/employee/performance",
+      "ok": true
+    },
+    {
+      "file": "41-employee-notices.jpg",
+      "title": "التعاميم",
+      "path": "/ar/employee/notices",
+      "ok": true
+    },
+    {
+      "file": "42-tech-maintenance.jpg",
+      "title": "الفني — الصيانة والإبلاغ عن عطل",
+      "path": "/ar/staff/maintenance",
+      "ok": true
+    },
+    {
+      "file": "43-tech-work-order.jpg",
+      "title": "أمر صيانة: بدء العمل وصرف قطعة بالباركود",
+      "path": "/ar/staff/maintenance/a14e965c-2296-492c-890c-c3d5c547bd4b",
+      "ok": true
+    },
+    {
+      "file": "44-tech-count.jpg",
+      "title": "الجرد — اختيار النطاق",
+      "path": "/ar/staff/count",
+      "ok": true
+    },
+    {
+      "file": "45-tech-count-scan.jpg",
+      "title": "الجرد بالباركود — ما تم وما لم يُجرد بعد",
+      "path": "/ar/staff/count/337bc323-901d-4520-98ca-c68194542ced",
+      "ok": true
+    }
+  ]
+}

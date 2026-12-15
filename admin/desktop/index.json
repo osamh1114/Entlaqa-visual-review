@@ -1,0 +1,426 @@
+{
+  "surface": "admin",
+  "viewport": "desktop",
+  "items": [
+    {
+      "file": "01-home.jpg",
+      "title": "الإدارة — الرئيسية (شبكة الأقسام)",
+      "path": "/ar/admin",
+      "ok": true
+    },
+    {
+      "file": "02-section-hr.jpg",
+      "title": "قسم: الموارد البشرية",
+      "path": "/ar/admin/section/hr",
+      "ok": true
+    },
+    {
+      "file": "03-section-sales.jpg",
+      "title": "قسم: المبيعات",
+      "path": "/ar/admin/section/sales",
+      "ok": true
+    },
+    {
+      "file": "04-section-finance.jpg",
+      "title": "قسم: المالية والمحاسبة",
+      "path": "/ar/admin/section/finance",
+      "ok": true
+    },
+    {
+      "file": "05-section-branches.jpg",
+      "title": "قسم: إدارة الفروع",
+      "path": "/ar/admin/section/branches",
+      "ok": true
+    },
+    {
+      "file": "06-section-rentals.jpg",
+      "title": "قسم: التأجير",
+      "path": "/ar/admin/section/rentals",
+      "ok": true
+    },
+    {
+      "file": "07-section-assets.jpg",
+      "title": "قسم: الأصول والمخزون",
+      "path": "/ar/admin/section/assets",
+      "ok": true
+    },
+    {
+      "file": "08-section-maintenance.jpg",
+      "title": "قسم: الصيانة",
+      "path": "/ar/admin/section/maintenance",
+      "ok": true
+    },
+    {
+      "file": "09-section-customers.jpg",
+      "title": "قسم: إدارة العملاء",
+      "path": "/ar/admin/section/customers",
+      "ok": true
+    },
+    {
+      "file": "10-section-marketing.jpg",
+      "title": "قسم: التسويق والعروض",
+      "path": "/ar/admin/section/marketing",
+      "ok": true
+    },
+    {
+      "file": "11-section-monitoring.jpg",
+      "title": "قسم: المراقبة الذكية",
+      "path": "/ar/admin/section/monitoring",
+      "ok": true
+    },
+    {
+      "file": "12-section-reports.jpg",
+      "title": "قسم: التقارير",
+      "path": "/ar/admin/section/reports",
+      "ok": true
+    },
+    {
+      "file": "13-section-tasks.jpg",
+      "title": "قسم: المهام والمتابعة",
+      "path": "/ar/admin/section/tasks",
+      "ok": true
+    },
+    {
+      "file": "14-section-purchasing.jpg",
+      "title": "قسم: المشتريات",
+      "path": "/ar/admin/section/purchasing",
+      "ok": true
+    },
+    {
+      "file": "15-section-users.jpg",
+      "title": "قسم: المستخدمون والصلاحيات",
+      "path": "/ar/admin/section/users",
+      "ok": true
+    },
+    {
+      "file": "16-section-settings.jpg",
+      "title": "قسم: الإعدادات",
+      "path": "/ar/admin/section/settings",
+      "ok": true
+    },
+    {
+      "file": "17-overview.jpg",
+      "title": "نظرة عامة",
+      "path": "/ar/admin/overview",
+      "ok": true
+    },
+    {
+      "file": "18-inbox.jpg",
+      "title": "صندوق المهام",
+      "path": "/ar/admin/inbox",
+      "ok": true
+    },
+    {
+      "file": "19-rentals.jpg",
+      "title": "التأجيرات",
+      "path": "/ar/admin/rentals",
+      "ok": true
+    },
+    {
+      "file": "20-contracts.jpg",
+      "title": "العقود",
+      "path": "/ar/admin/contracts",
+      "ok": true
+    },
+    {
+      "file": "21-customers.jpg",
+      "title": "العملاء",
+      "path": "/ar/admin/customers",
+      "ok": true
+    },
+    {
+      "file": "22-customers-detail.jpg",
+      "title": "ملف عميل",
+      "path": "/ar/admin/customers/0be1edce-a8f2-49b8-987f-11127a41bcfb",
+      "ok": true
+    },
+    {
+      "file": "23-bikes.jpg",
+      "title": "المركبات",
+      "path": "/ar/admin/bikes",
+      "ok": true
+    },
+    {
+      "file": "24-bikes-detail.jpg",
+      "title": "تفاصيل مركبة",
+      "path": "/ar/admin/bikes/3888a2dd-ce95-4163-b0fe-942b4e43781d",
+      "ok": true
+    },
+    {
+      "file": "25-bikes-new.jpg",
+      "title": "إضافة مركبة",
+      "path": "/ar/admin/bikes/new",
+      "ok": true
+    },
+    {
+      "file": "26-bikes-labels.jpg",
+      "title": "ملصقات المركبات",
+      "path": "/ar/admin/bikes/labels",
+      "ok": true
+    },
+    {
+      "file": "27-bike-types.jpg",
+      "title": "أنواع المركبات",
+      "path": "/ar/admin/bike-types",
+      "ok": true
+    },
+    {
+      "file": "28-branches.jpg",
+      "title": "الفروع",
+      "path": "/ar/admin/branches",
+      "ok": true
+    },
+    {
+      "file": "29-branches-detail.jpg",
+      "title": "تفاصيل فرع",
+      "path": "/ar/admin/branches/22222222-2222-4222-8222-222222222222",
+      "ok": true
+    },
+    {
+      "file": "30-pricing.jpg",
+      "title": "التسعير",
+      "path": "/ar/admin/pricing",
+      "ok": true
+    },
+    {
+      "file": "31-discounts.jpg",
+      "title": "الخصومات والأكواد",
+      "path": "/ar/admin/discounts",
+      "ok": true
+    },
+    {
+      "file": "32-followups.jpg",
+      "title": "المتابعات",
+      "path": "/ar/admin/followups",
+      "ok": true
+    },
+    {
+      "file": "33-refunds.jpg",
+      "title": "المرتجعات",
+      "path": "/ar/admin/refunds",
+      "ok": true
+    },
+    {
+      "file": "34-shifts.jpg",
+      "title": "الورديات",
+      "path": "/ar/admin/shifts",
+      "ok": true
+    },
+    {
+      "file": "35-transfers.jpg",
+      "title": "النقل بين الفروع",
+      "path": "/ar/admin/transfers",
+      "ok": true
+    },
+    {
+      "file": "36-reports.jpg",
+      "title": "التقارير",
+      "path": "/ar/admin/reports",
+      "ok": true
+    },
+    {
+      "file": "37-stock.jpg",
+      "title": "المخزون وقطع الغيار",
+      "path": "/ar/admin/stock",
+      "ok": true
+    },
+    {
+      "file": "38-stock-transfers.jpg",
+      "title": "تحويلات المخزون",
+      "path": "/ar/admin/stock/transfers",
+      "ok": true
+    },
+    {
+      "file": "39-counts.jpg",
+      "title": "الجرد",
+      "path": "/ar/admin/counts",
+      "ok": true
+    },
+    {
+      "file": "40-counts-detail.jpg",
+      "title": "جلسة جرد",
+      "path": "/ar/admin/counts/5cf03ab6-a855-441c-bba4-3b1ae4c84cff",
+      "ok": true
+    },
+    {
+      "file": "41-maintenance.jpg",
+      "title": "الصيانة",
+      "path": "/ar/admin/maintenance",
+      "ok": true
+    },
+    {
+      "file": "42-maintenance-detail.jpg",
+      "title": "أمر صيانة",
+      "path": "/ar/admin/maintenance/3ff88833-af6e-4a55-94d1-c3c005491a35",
+      "ok": true
+    },
+    {
+      "file": "43-purchasing.jpg",
+      "title": "المشتريات",
+      "path": "/ar/admin/purchasing",
+      "ok": true
+    },
+    {
+      "file": "44-purchasing-detail.jpg",
+      "title": "أمر شراء",
+      "path": "/ar/admin/purchasing/2c5b46f6-3b87-4e91-ade9-be052d1f32dc",
+      "ok": true
+    },
+    {
+      "file": "45-suppliers.jpg",
+      "title": "الموردون ومقارنة الأسعار",
+      "path": "/ar/admin/purchasing/suppliers",
+      "ok": true
+    },
+    {
+      "file": "46-used-sales.jpg",
+      "title": "بيع المركبات المستعملة",
+      "path": "/ar/admin/sales",
+      "ok": true
+    },
+    {
+      "file": "47-report-inventory.jpg",
+      "title": "تقرير المخزون والصيانة",
+      "path": "/ar/admin/reports/inventory",
+      "ok": true
+    },
+    {
+      "file": "48-hr.jpg",
+      "title": "الموارد البشرية",
+      "path": "/ar/admin/hr",
+      "ok": true
+    },
+    {
+      "file": "49-hr-employees.jpg",
+      "title": "الموظفون",
+      "path": "/ar/admin/hr/employees",
+      "ok": true
+    },
+    {
+      "file": "50-hr-employees-detail.jpg",
+      "title": "ملف موظف",
+      "path": "/ar/admin/hr/employees/f24881ac-6a17-4864-9ac5-3360f09ade74",
+      "ok": true
+    },
+    {
+      "file": "51-hr-employees-new.jpg",
+      "title": "إضافة موظف",
+      "path": "/ar/admin/hr/employees/new",
+      "ok": true
+    },
+    {
+      "file": "52-hr-attendance.jpg",
+      "title": "الحضور",
+      "path": "/ar/admin/hr/attendance",
+      "ok": true
+    },
+    {
+      "file": "53-hr-roster.jpg",
+      "title": "جدول المناوبات",
+      "path": "/ar/admin/hr/roster",
+      "ok": true
+    },
+    {
+      "file": "54-hr-leave.jpg",
+      "title": "الإجازات",
+      "path": "/ar/admin/hr/leave",
+      "ok": true
+    },
+    {
+      "file": "55-hr-discipline.jpg",
+      "title": "الانضباط",
+      "path": "/ar/admin/hr/discipline",
+      "ok": true
+    },
+    {
+      "file": "56-hr-tasks.jpg",
+      "title": "المهام",
+      "path": "/ar/admin/hr/tasks",
+      "ok": true
+    },
+    {
+      "file": "57-hr-targets.jpg",
+      "title": "الأهداف",
+      "path": "/ar/admin/hr/targets",
+      "ok": true
+    },
+    {
+      "file": "58-hr-kpi.jpg",
+      "title": "مؤشرات الأداء",
+      "path": "/ar/admin/hr/kpi",
+      "ok": true
+    },
+    {
+      "file": "59-hr-payroll.jpg",
+      "title": "الرواتب",
+      "path": "/ar/admin/hr/payroll",
+      "ok": true
+    },
+    {
+      "file": "60-hr-circulars.jpg",
+      "title": "التعاميم",
+      "path": "/ar/admin/hr/circulars",
+      "ok": true
+    },
+    {
+      "file": "61-hr-settings.jpg",
+      "title": "إعدادات الموارد البشرية",
+      "path": "/ar/admin/hr/settings",
+      "ok": true
+    },
+    {
+      "file": "62-users.jpg",
+      "title": "المستخدمون",
+      "path": "/ar/admin/users",
+      "ok": true
+    },
+    {
+      "file": "63-users-detail.jpg",
+      "title": "تفاصيل مستخدم",
+      "path": "/ar/admin/users/a0000000-0000-4000-8000-000000000003",
+      "ok": true
+    },
+    {
+      "file": "64-roles.jpg",
+      "title": "الأدوار والصلاحيات",
+      "path": "/ar/admin/roles",
+      "ok": true
+    },
+    {
+      "file": "65-roles-detail.jpg",
+      "title": "تفاصيل دور",
+      "path": "/ar/admin/roles/f413ee62-e649-44fc-97b7-0fd54bdec494",
+      "ok": true
+    },
+    {
+      "file": "66-audit.jpg",
+      "title": "سجل التدقيق",
+      "path": "/ar/admin/audit",
+      "ok": true
+    },
+    {
+      "file": "67-settings.jpg",
+      "title": "الإعدادات",
+      "path": "/ar/admin/settings",
+      "ok": true
+    },
+    {
+      "file": "68-setup.jpg",
+      "title": "الإعداد الأولي",
+      "path": "/ar/admin/setup",
+      "ok": true
+    },
+    {
+      "file": "69-search.jpg",
+      "title": "البحث",
+      "path": "/ar/admin/search",
+      "ok": true
+    },
+    {
+      "file": "70-en-home.jpg",
+      "title": "English (LTR) — Admin home",
+      "path": "/en/admin",
+      "ok": true
+    }
+  ]
+}
